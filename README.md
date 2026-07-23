@@ -63,3 +63,5 @@ The application will be available at http://127.0.0.1:5000 in your web browser.
 
 ☁️ Deployment
 This project is configured for easy deployment on Vercel. The vercel.json file contains the necessary build and routing configurations. To deploy, simply import the GitHub repository into Vercel and add your API_KEY as an environment variable in the project settings.
+
+

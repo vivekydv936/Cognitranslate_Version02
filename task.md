@@ -14,7 +14,7 @@
     - [x] Backend: Integrate ElevenLabs API for Voice Cloning & TTS <!-- id: 11 -->
     - [x] Backend: Update translation logic to handle audio input <!-- id: 12 -->
     - [x] UI: Add audio playback for translated result <!-- id: 13 -->
-- [x] Verify Features <!-- id: 14 -->
+- [x] Verify Features  <!-- id: 14 -->
 - [ ] Future Enhancements <!-- id: 15 -->
     - [ ] Document Translation (PDF/Word) <!-- id: 16 -->
     - [ ] Live Conversation Mode <!-- id: 17 -->
